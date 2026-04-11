@@ -68,15 +68,6 @@ password-generator/
 
 
 
-Inspired By
-
-This project was built as part of a hands-on coding initiative using Warp AI and GitHub to showcase real-world Python proficiency.
-
-
-
-&nbsp;License
-
-This project is licensed under the MIT License.
 
 
 
