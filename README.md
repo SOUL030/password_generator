@@ -2,7 +2,7 @@
 
 
 
-A simple yet powerful Python-based password generator built using Warp AI and enhanced with clipboard support via `pyperclip`.
+A simple yet powerful Python-based password generator enhanced with clipboard support via `pyperclip`.
 
 
 
